@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Flores para Ti - Con Amor</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      text-align: center;
+      background: #fff0f5;
+    }
+    h1, h2, h3 {
+      color: #d63384;
+    }
+    img {
+      max-width: 300px;
+      border-radius: 12px;
+      box-shadow: 0 0 10px rgba(0,0,0,0.2);
+    }
+  </style>
+</head>
+<body>
+  <h1>Para Ti, mi con cariño</h1>
+  <p>▶ Una dulce melodía para ti</p>
+  <img src="flores.jpg" alt="Flores para ti">
+  <h3>Con todo mi cariño</h3>
+  <p>Que tu corazón florezca con cada nuevo día.</p>
+
+  <h1>Brillo en el Alma</h1>
+  <img src="flor.gif" alt="Flor animada">
+  <h3>Eres mi flor más hermosa</h3>
+  <p>Tu luz ilumina mi mundo y lo hace más bonito.</p>
+</body>
+</html>
